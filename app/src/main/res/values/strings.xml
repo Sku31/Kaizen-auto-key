@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Kaizen Auth</string>
+    <string name="header_brand">KAIZEN AUTHENTICATOR</string>
+    <string name="header_subtitle">Security dashboard</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_security">Security</string>
+    <string name="nav_backup">Backup</string>
+    <string name="action_add_account">Add account</string>
+    <string name="action_scan_qr">Scan QR code</string>
+    <string name="action_import_qr_image">Import QR image</string>
+    <string name="action_enter_manually">Enter setup key</string>
+    <string name="action_copy_code">Copy code</string>
+    <string name="action_next_hotp">Generate next code</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save account</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_unlock">Unlock vault</string>
+    <string name="search_accounts_hint">Search accounts or issuers</string>
+    <string name="empty_vault_title">Your vault is ready</string>
+    <string name="empty_vault_subtitle">Scan a GitHub or standard 2FA QR code, or enter a Base32 setup key manually. Everything stays encrypted offline on this device.</string>
+    <string name="code_copied_message">Code copied to clipboard</string>
+    <string name="clipboard_cleared_message">Clipboard cleared for your security</string>
+    <string name="lock_title">SECURE ACCESS</string>
+    <string name="lock_subtitle">Authenticate to unlock Kaizen Vault</string>
+    <string name="biometric_prompt_title">Unlock Kaizen Authenticator</string>
+    <string name="biometric_prompt_subtitle">Confirm your identity to access 2FA codes</string>
+    <string name="biometric_prompt_negative">Use PIN</string>
+    <string name="backup_warning_title">Handle encrypted backups carefully</string>
+    <string name="backup_warning_body">Backups are encrypted with AES-256-GCM and PBKDF2-SHA256 using your passphrase. Choose a strong passphrase you will remember — lost passphrases cannot be recovered.</string>
+    <string name="github_guide_title">GitHub 2FA Quick Guide</string>
+    <string name="github_guide_body">In GitHub, open Settings → Password and authentication → Authenticator app. Scan the QR code or enter the setup key. Never enter your GitHub password or recovery codes here.</string>
+</resources>

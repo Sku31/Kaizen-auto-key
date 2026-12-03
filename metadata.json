@@ -1,0 +1,6 @@
+{
+  "name": "Kaizen Auth",
+  "description": "Offline-first, hardware-backed Android TOTP & HOTP two-factor authenticator with GitHub compatibility, AES-256-GCM encryption, biometric lock, QR scanner, and encrypted backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
